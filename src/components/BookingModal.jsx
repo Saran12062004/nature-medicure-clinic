@@ -35,6 +35,10 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
   const submit = (e) => {
     e.preventDefault()
     if (!validate()) return
+    if (!CLINIC.whatsapp) {
+      setErrors({ general: 'Online booking is not switched on yet. Please call the clinic directly.' })
+      return
+    }
     const lines = [
       `Hello ${CLINIC.name}, I would like to book a consultation.`,
       '',
@@ -112,6 +116,7 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
           <p className="small muted">
             In an emergency (chest pain, breathlessness, heavy bleeding, sudden weakness or confusion), call 108 or 112 now.
           </p>
+          {errors.general && <p className="error">{errors.general}</p>}
           <div className="modal-actions">
             <button type="button" className="btn ghost" onClick={onClose}>Cancel</button>
             <button type="submit" className="btn gold">Send request on WhatsApp</button>
