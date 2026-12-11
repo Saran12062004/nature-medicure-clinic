@@ -246,3 +246,6 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
 .trust { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .trust li { font: 13px Arial, sans-serif; color: var(--muted); padding-left: 16px; position: relative; }
 .trust li::before { content: ''; position: absolute; left: 0; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+
+/* Phone: keep the concerns panel clear of the sticky header after a body tap */
+.panel { scroll-margin-top: 96px; }

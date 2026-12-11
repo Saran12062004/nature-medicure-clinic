@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useMemo, useRef, useState } from 'react'
 import BodyMap from './components/BodyMap'
 import BookingModal from './components/BookingModal'
 import { CATEGORIES, REGIONS, conditionsFor } from './data/regions'
@@ -43,6 +43,7 @@ export default function App() {
   const [checked, setChecked] = useState([])
   const [modalOpen, setModalOpen] = useState(false)
   const [hoverLabel, setHoverLabel] = useState(null)
+  const panelRef = useRef(null)
 
   const region = REGIONS.find((r) => r.id === selected)
   const groups = useMemo(() => conditionsFor(selected), [selected])
@@ -52,6 +53,10 @@ export default function App() {
       if (prev !== id) setChecked([])
       return id
     })
+    // On phones the concerns panel sits below the 3D figure: bring it into view after a body tap.
+    if (window.matchMedia('(max-width: 960px)').matches) {
+      setTimeout(() => panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150)
+    }
   }, [])
 
   const toggle = (item) =>
@@ -110,7 +115,7 @@ export default function App() {
 
             <div className="hero-figure">
               <BodyMap selected={selected} onSelect={pick} onHoverChange={setHoverLabel} />
-              <div className="panel" aria-live="polite">
+              <div className="panel" aria-live="polite" ref={panelRef}>
                 {!region && (
                   <p className="muted">
                     {hoverLabel
