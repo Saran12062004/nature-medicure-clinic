@@ -82,20 +82,19 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
       slot,
       notes: form.notes.trim(),
     })
+    // WhatsApp formatting: *bold*, emoji labels and a clear token line for the doctor.
     const lines = [
-      `Booking token: ${record.token}`,
-      `Hello ${CLINIC.name}, I would like to book a consultation.`,
-      '',
-      `Name: ${record.name}`,
-      `Phone: ${record.phone}`,
-      record.age && `Age: ${record.age}`,
-      record.gender && `Gender: ${record.gender}`,
-      record.area && `Area: ${record.area}`,
-      `Concerns: ${record.concerns.join('; ')}`,
-      `Preferred slot: ${record.date}, ${record.slot}`,
-      record.notes && `Notes: ${record.notes}`,
-      '',
-      'Please confirm the slot.',
+      `🎫 *TOKEN: ${record.token}*`,
+      '━━━━━━━━━━━━━━━',
+      `👤 *Name:* ${record.name}`,
+      `📱 *Phone:* ${record.phone}`,
+      record.age || record.gender ? `🎂 *Age / Gender:* ${[record.age, record.gender].filter(Boolean).join(' / ')}` : '',
+      record.area && `📍 *Area:* ${record.area}`,
+      `🩺 *Concerns:* ${record.concerns.join(', ')}`,
+      `🗓️ *Slot:* ${record.date}, ${record.slot}`,
+      record.notes && `📝 *Notes:* ${record.notes}`,
+      '━━━━━━━━━━━━━━━',
+      'Please confirm the slot. 🙏',
     ].filter(Boolean)
     const message = lines.join('\n')
     const url = `https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent(message)}`
