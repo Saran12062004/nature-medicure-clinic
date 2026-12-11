@@ -101,6 +101,11 @@ export default function App() {
                 <li><b>2</b> Pick your concerns</li>
                 <li><b>3</b> Send your request</li>
               </ol>
+              <ul className="trust" aria-label="Clinic highlights">
+                <li>B.U.M.S. qualified Unani physician</li>
+                <li>Open every day, 7 PM to 9 PM</li>
+                <li>Pernambut, Tamil Nadu</li>
+              </ul>
             </div>
 
             <div className="hero-figure">
@@ -183,6 +188,20 @@ export default function App() {
                 Unani treatment is not one-size-fits-all. Dosage and advice are personal, and we ask you to tell us about any
                 other medicines you take, because some traditional medicines can interact with them.
               </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="doctor">
+          <div className="wrap about-grid doctor-grid">
+            <div className="doc-photo" role="img" aria-label="Doctor photo placeholder">
+              <span>Photo<br />coming soon</span>
+            </div>
+            <div>
+              <div className="eyebrow">Meet the physician</div>
+              <h2>Unani care from a qualified physician.</h2>
+              <p className="lead">B.U.M.S. qualified, practising Unani medicine in Pernambut, with a focus on listening first and treating each person as an individual.</p>
+              <p className="muted">Add a short personal note and a clear photo here once the doctor shares them.</p>
             </div>
           </div>
         </section>

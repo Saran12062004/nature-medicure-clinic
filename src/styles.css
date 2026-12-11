@@ -241,3 +241,15 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
 .day, .slot { min-height: 44px; display: inline-flex; align-items: center; }
 
 /* Booking confirmation */
+
+/* Redesign: trust strip, doctor section */
+.trust { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.trust li { font: 13px Arial, sans-serif; color: var(--muted); padding-left: 16px; position: relative; }
+.trust li::before { content: ''; position: absolute; left: 0; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.doctor-grid { align-items: center; }
+.doc-photo {
+  aspect-ratio: 4 / 5; width: 100%; max-width: 360px; border-radius: 18px; border: 2px dashed var(--line);
+  background: linear-gradient(160deg, #eef6f3, #ffffff); display: grid; place-items: center;
+  color: var(--muted); font: 15px Arial, sans-serif; text-align: center; line-height: 1.4;
+}
+@media (max-width: 960px) { .doc-photo { max-width: 260px; } }
