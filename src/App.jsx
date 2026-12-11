@@ -192,20 +192,6 @@ export default function App() {
           </div>
         </section>
 
-        <section id="doctor">
-          <div className="wrap about-grid doctor-grid">
-            <div className="doc-photo" role="img" aria-label="Doctor photo placeholder">
-              <span>Photo<br />coming soon</span>
-            </div>
-            <div>
-              <div className="eyebrow">Meet the physician</div>
-              <h2>Unani care from a qualified physician.</h2>
-              <p className="lead">B.U.M.S. qualified, practising Unani medicine in Pernambut, with a focus on listening first and treating each person as an individual.</p>
-              <p className="muted">Add a short personal note and a clear photo here once the doctor shares them.</p>
-            </div>
-          </div>
-        </section>
-
         <section className="soft" id="approach">
           <div className="wrap">
             <div className="eyebrow">How a visit works</div>
