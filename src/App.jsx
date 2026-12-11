@@ -53,10 +53,8 @@ export default function App() {
       if (prev !== id) setChecked([])
       return id
     })
-    // On phones the concerns panel sits below the 3D figure: bring it into view after a body tap.
-    if (window.matchMedia('(max-width: 960px)').matches) {
-      setTimeout(() => panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150)
-    }
+    // The concerns panel sits below the 3D figure: bring it into view after a body tap (all screen sizes).
+    setTimeout(() => panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150)
   }, [])
 
   const toggle = (item) =>
