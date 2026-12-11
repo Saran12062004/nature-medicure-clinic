@@ -1,8 +1,8 @@
 :root {
   --green: #203d31;
   --deep: #142a21;
-  --gold: #b58b50;
-  --gold-soft: #e2c18c;
+  --gold: #1f6f63;
+  --gold-soft: #9fd6c9;
   --cream: #f6f8f6;
   --paper: #ffffff;
   --ink: #1c2a23;
@@ -42,8 +42,8 @@ p { margin: 0 0 14px; }
   transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 .btn:hover { transform: translateY(-1px); }
-.btn.gold { background: var(--gold); color: #fff; box-shadow: 0 8px 22px -10px #b58b50aa; }
-.btn.gold:hover { background: #a57c42; }
+.btn.gold { background: var(--gold); color: #fff; box-shadow: 0 8px 22px -10px #1f6f6388; }
+.btn.gold:hover { background: #185a50; }
 .btn.ghost { border-color: var(--green); color: var(--green); }
 .btn.ghost:hover { background: var(--green); color: #fff; }
 .btn.ghost.dark { border-color: var(--green); color: var(--green); }
@@ -176,7 +176,7 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
   display: block; width: 100%; margin-top: 6px; padding: 10px 12px; border: 1px solid #cfc6b5;
   border-radius: 6px; background: #fff; color: var(--ink); font: 15px Arial, sans-serif;
 }
-.modal input:focus, .modal select:focus, .modal textarea:focus { outline: 2px solid #b58b5066; border-color: var(--gold); }
+.modal input:focus, .modal select:focus, .modal textarea:focus { outline: 2px solid #1f6f6366; border-color: var(--gold); }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
 .modal .btn.ghost { color: var(--green); border-color: var(--line); }
@@ -213,7 +213,7 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
 }
 
 /* anatomy viewer */
-.bodymap-viewer { --oa3d-accent: #b58b50; --oa3d-accent-deep: #8c6a36; --oa3d-surface: #ffffff; --oa3d-surface-sunken: #f6f8f6; --oa3d-border: #e3e9e4; --oa3d-text: #1c2a23; --oa3d-text-muted: #55645b; }
+.bodymap-viewer { --oa3d-accent: #1f6f63; --oa3d-accent-deep: #155048; --oa3d-surface: #ffffff; --oa3d-surface-sunken: #f6f8f6; --oa3d-border: #e3e9e4; --oa3d-text: #1c2a23; --oa3d-text-muted: #55645b; }
 .bodymap-viewer canvas { border-radius: 16px; }
 .model-credit { font: 11px/1.5 Arial, sans-serif; color: var(--muted); margin: 8px 4px 0; }
 .hero-grid > *, .story-grid > *, .visit-grid > *, .about-grid > *, .faq-wrap > * { min-width: 0; }
