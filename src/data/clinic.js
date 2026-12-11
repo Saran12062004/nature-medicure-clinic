@@ -15,7 +15,7 @@ export const CLINIC = {
   // Days use JS weekday numbers: 0 = Sunday ... 6 = Saturday.
   slots: {
     openDays: [1, 2, 3, 4, 5, 6],
-    times: ['10:00 AM', '10:30 AM', '11:00 AM', '11:30 AM', '12:00 PM', '5:00 PM', '5:30 PM', '6:00 PM', '6:30 PM', '7:00 PM'],
+    times: ['7:00 PM', '7:30 PM', '8:00 PM', '8:30 PM'], // clinic time 7 PM to 9 PM (confirmed by Dr. Waseem)
     // Dates (YYYY-MM-DD) the doctor is not available, e.g. holidays.
     closedDates: [],
     daysAhead: 14,
