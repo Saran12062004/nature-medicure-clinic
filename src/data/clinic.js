@@ -14,7 +14,7 @@ export const CLINIC = {
   // Booking slots. PLACEHOLDER until the doctor confirms the real timings.
   // Days use JS weekday numbers: 0 = Sunday ... 6 = Saturday.
   slots: {
-    openDays: [1, 2, 3, 4, 5, 6],
+    openDays: [0, 1, 2, 3, 4, 5, 6],
     times: ['7:00 PM', '7:30 PM', '8:00 PM', '8:30 PM'], // clinic time 7 PM to 9 PM (confirmed by Dr. Waseem)
     // Dates (YYYY-MM-DD) the doctor is not available, e.g. holidays.
     closedDates: [],
