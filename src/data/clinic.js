@@ -8,7 +8,7 @@ export const CLINIC = {
   // Country code + number, digits only, used for the WhatsApp link.  VERIFY.
   whatsapp: '919786367015',
   phoneDisplay: '+91 97863 67015', // VERIFY
-  email: 'hk_waseem@yahoo.com', // VERIFY
+  email: 'naturemedicure7@gmail.com',
   // null = not confirmed yet; the site then asks visitors to call / WhatsApp for timings.
   hours: null,
   // Booking slots. PLACEHOLDER until the doctor confirms the real timings.
