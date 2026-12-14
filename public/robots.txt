@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saran12062004.github.io/nature-medicure-clinic/sitemap.xml
+Sitemap: https://naturemedicure.in/sitemap.xml

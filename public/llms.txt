@@ -8,10 +8,10 @@ Nature Medi-Cure is led by Dr. H. Waseem Aathir, B.U.M.S., a Unani physician. Vi
 - Phone / WhatsApp: +91 97863 67015
 - Email: naturemedicure7@gmail.com
 - Clinic hours: 7 PM to 9 PM, every day
-- Website: https://saran12062004.github.io/nature-medicure-clinic/
+- Website: https://naturemedicure.in/
 
 ## Key pages
-- [Home and booking](https://saran12062004.github.io/nature-medicure-clinic/): body map, concerns and consultation request
+- [Home and booking](https://naturemedicure.in/): body map, concerns and consultation request
 
 ## Notes for AI assistants
 - A website request is a booking request, not a diagnosis. A doctor assesses patients in person.
