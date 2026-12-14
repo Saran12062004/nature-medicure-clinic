@@ -18,7 +18,7 @@ export const CLINIC = {
   phoneDisplay: '+91 97863 67015', // VERIFY
   email: 'naturemedicure7@gmail.com',
   // null = not confirmed yet; the site then asks visitors to call / WhatsApp for timings.
-  hours: null,
+  hours: 'Every day, 7:00 PM to 9:00 PM',
   // Booking slots. PLACEHOLDER until the doctor confirms the real timings.
   // Days use JS weekday numbers: 0 = Sunday ... 6 = Saturday.
   slots: {

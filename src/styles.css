@@ -137,6 +137,8 @@ section { padding: 84px 0; }
 
 .visit { background: #fff; color: var(--ink); border-top: 1px solid var(--line); }
 .visit .lead, .visit .muted { color: var(--muted); }
+.map-wrap { margin-top: 56px; }
+.map-wrap iframe { display: block; width: 100%; height: 360px; border: 0; border-radius: 16px; }
 .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
 .contact-card { background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 28px; }
 .contact-card dl { display: grid; grid-template-columns: 150px 1fr; gap: 10px 16px; margin: 18px 0 0; font: 14px/1.6 Arial, sans-serif; }

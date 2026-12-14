@@ -11,6 +11,10 @@ const whatsappLink = CLINIC.whatsapp
     )}`
   : '#visit'
 
+const MAP_QUERY = encodeURIComponent(CLINIC.addressLine)
+const mapsLink = `https://www.google.com/maps/search/?api=1&query=${MAP_QUERY}`
+const mapEmbed = `https://www.google.com/maps?q=${MAP_QUERY}&output=embed`
+
 const FAQ = [
   {
     q: 'What is Unani medicine?',
@@ -22,7 +26,7 @@ const FAQ = [
   },
   {
     q: 'Where is Nature Medi-Cure located?',
-    a: `The clinic is in ${CLINIC.location}. Consultation timings are confirmed when you call or WhatsApp the clinic.`,
+    a: `The clinic is at ${CLINIC.addressLine}. Clinic hours are 7 PM to 9 PM, every day.`,
   },
   {
     q: 'Which conditions are treated?',
@@ -255,7 +259,12 @@ export default function App() {
               <h3>{CLINIC.name}</h3>
               <p className="muted">{CLINIC.doctorRole}</p>
               <dl>
-                <dt>Location</dt><dd>{CLINIC.location}</dd>
+                <dt>Address</dt>
+                <dd>
+                  {CLINIC.addressLine}
+                  <br />
+                  <a href={mapsLink} target="_blank" rel="noopener noreferrer">Get directions</a>
+                </dd>
                 <dt>Phone / WhatsApp</dt>
                 <dd>{CLINIC.phoneDisplay ? <a href={`tel:+${CLINIC.whatsapp}`}>{CLINIC.phoneDisplay}</a> : 'To be added'}</dd>
                 <dt>Email</dt>
@@ -263,6 +272,14 @@ export default function App() {
                 <dt>Timings</dt><dd>{CLINIC.hours ?? 'Please call or WhatsApp to confirm timings.'}</dd>
               </dl>
             </div>
+          </div>
+          <div className="wrap map-wrap">
+            <iframe
+              title="Map to Nature Medi-Cure, 12/46 Dada Street, Pernambut"
+              src={mapEmbed}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </section>
 
