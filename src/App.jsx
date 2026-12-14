@@ -284,6 +284,7 @@ export default function App() {
             <span><strong>NATURE MEDI-CURE</strong><small>{CLINIC.tagline}</small></span>
           </div>
           <p>Traditional Unani consultation in Pernambut, Tamil Nadu.</p>
+          <address>{CLINIC.addressLine}</address>
         </div>
       </footer>
 

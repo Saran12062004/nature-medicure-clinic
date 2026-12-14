@@ -5,6 +5,14 @@ export const CLINIC = {
   doctor: 'Dr. H. Waseem Aathir, B.U.M.S.',
   doctorRole: 'Unani Physician',
   location: 'Pernambut, Tamil Nadu',
+  address: {
+    street: '12/46 Dada Street',
+    locality: 'Pernambut',
+    region: 'Tamil Nadu',
+    postalCode: '635810',
+    country: 'IN',
+  },
+  addressLine: '12/46 Dada Street, Pernambut, Tamil Nadu 635810',
   // Country code + number, digits only, used for the WhatsApp link.  VERIFY.
   whatsapp: '919786367015',
   phoneDisplay: '+91 97863 67015', // VERIFY
