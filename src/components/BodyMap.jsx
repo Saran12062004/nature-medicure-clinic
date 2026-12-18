@@ -36,7 +36,7 @@ export default function BodyMap({ selected, onSelect, onHoverChange }) {
         showSexToggle
         defaultLayers={{
           skin: false,
-          skeleton: true,
+          skeleton: false,
           joints: true,
           muscles: false,
           organs: true,
