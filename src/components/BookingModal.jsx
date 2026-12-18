@@ -215,6 +215,11 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
             In an emergency (chest pain, breathlessness, heavy bleeding, sudden weakness or confusion), call 108 or 112 now.
           </p>
           {errors.general && <p className="error">{errors.general}</p>}
+          {errors.concerns && (
+            <p className="error concern-submit-error" role="alert">
+              {errors.concerns} Close this form, tap an area on the body map or choose from the list, then send again.
+            </p>
+          )}
           <div className="modal-actions">
             <button type="button" className="btn ghost" onClick={onClose}>Cancel</button>
             <button type="submit" className="btn gold">Send request on WhatsApp</button>
