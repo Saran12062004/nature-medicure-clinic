@@ -11,9 +11,10 @@ const whatsappLink = CLINIC.whatsapp
     )}`
   : '#visit'
 
-const MAP_QUERY = encodeURIComponent(CLINIC.addressLine)
-const mapsLink = `https://www.google.com/maps/search/?api=1&query=${MAP_QUERY}`
-const mapEmbed = `https://www.google.com/maps?q=${MAP_QUERY}&output=embed`
+// Exact clinic pin, confirmed by Dr. Waseem Aathir.
+const MAP_COORDS = '12.937099,78.717743'
+const mapsLink = `https://www.google.com/maps/search/?api=1&query=${MAP_COORDS}`
+const mapEmbed = `https://www.google.com/maps?q=${MAP_COORDS}&z=17&output=embed`
 
 const FAQ = [
   {
