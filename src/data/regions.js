@@ -117,6 +117,7 @@ export const REGIONS = [
   { id: 'legs', label: 'Legs & Veins', categories: ['vascular'], pins: [[-0.12, 0.7, 0.08], [0.12, 0.25, 0.08]] },
   { id: 'feet', label: 'Feet', categories: ['neuro'], pins: [[-0.125, 0.05, 0.12], [0.125, 0.05, 0.12]] },
   { id: 'skin', label: 'Arms & Skin', categories: ['skin'], pins: [[-0.4, 0.95, 0.07], [0.4, 0.95, 0.07]] },
+  { id: 'nerves', label: 'Nerves & Sensation', categories: ['neuro'], pins: [[-0.4, 1.0, 0.0], [0.4, 1.0, 0.0], [0, 1.25, 0.0]] },
 ]
 
 export const conditionsFor = (regionId) => {
