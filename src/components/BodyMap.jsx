@@ -41,7 +41,7 @@ export default function BodyMap({ selected, onSelect, onHoverChange }) {
           muscles: false,
           organs: true,
           vessels: false,
-          nerves: false,
+          nerves: true,
         }}
         modelUrls={{ male: './models/anatomy-male.glb', female: './models/anatomy-female.glb' }}
         highlightedKeys={highlightedKeys}
