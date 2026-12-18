@@ -18,7 +18,7 @@ export const CLINIC = {
   phoneDisplay: '+91 97863 67015', // VERIFY
   email: 'naturemedicure7@gmail.com',
   // Google Apps Script web app URL for the booking sheet (see docs/booking-sheet.gs). null = off.
-  sheetUrl: null,
+  sheetUrl: 'https://script.google.com/macros/s/AKfycbwQr5yW6CMnWOJusf62gWl9Y4PFR9xuIZt_LodI8pOWC01geeFqEU0AB6u5OGd8wFh2/exec',
   // null = not confirmed yet; the site then asks visitors to call / WhatsApp for timings.
   hours: 'Every day, 7:00 PM to 9:00 PM',
   // Booking slots. PLACEHOLDER until the doctor confirms the real timings.
