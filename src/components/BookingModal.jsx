@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { CLINIC } from '../data/clinic'
-import { createBooking } from '../data/bookings'
+import { createBooking, sendToSheet } from '../data/bookings'
 
 const EMPTY = { name: '', phone: '', age: '', gender: '', notes: '' }
 const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
@@ -71,7 +71,7 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
       setErrors({ general: 'Online booking is not switched on yet. Please call the clinic directly.' })
       return
     }
-    const record = createBooking({
+    const details = {
       name: form.name.trim(),
       phone: form.phone.replace(/\s|-/g, ''),
       age: form.age.trim(),
@@ -81,7 +81,9 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
       date: dayLabel,
       slot,
       notes: form.notes.trim(),
-    })
+    }
+    const record = createBooking(details)
+    sendToSheet(record, CLINIC.sheetUrl)
     // WhatsApp formatting: *bold*, emoji labels and a clear token line for the doctor.
     const lines = [
       `🎫 *TOKEN: ${record.token}*`,

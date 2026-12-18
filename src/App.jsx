@@ -303,6 +303,15 @@ export default function App() {
           </div>
           <p>Traditional Unani consultation in Pernambut, Tamil Nadu.</p>
           <address>{CLINIC.addressLine}</address>
+          <nav className="foot-links" aria-label="Health concerns">
+            <a href="/pernambut/">Unani clinic in Pernambut</a>
+            <a href="/conditions/joint-pain/">Joint pain</a>
+            <a href="/conditions/acidity-gastritis/">Acidity &amp; gastritis</a>
+            <a href="/conditions/piles-fissure-fistula/">Piles &amp; fissure</a>
+            <a href="/conditions/skin-conditions/">Skin problems</a>
+            <a href="/conditions/nerve-pain-numbness/">Nerve pain &amp; numbness</a>
+            <a href="/conditions/headache-migraine/">Headache &amp; migraine</a>
+          </nav>
           <p className="reg">Registered clinic (TN Clinical Establishments Act): VELRAYU20250015019, valid till 18 March 2030</p>
         </div>
       </footer>

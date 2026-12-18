@@ -36,6 +36,22 @@ export function createBooking(details) {
   return record
 }
 
+// Sends a copy of the booking to the clinic's Google Sheet (via Apps Script), when CLINIC.sheetUrl is set.
+// Fire-and-forget: the WhatsApp message still works if this fails.
+export function sendToSheet(record, sheetUrl) {
+  if (!sheetUrl) return
+  try {
+    fetch(sheetUrl, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(record),
+    }).catch(() => {})
+  } catch {
+    // ignore
+  }
+}
+
 export function updateBooking(token, patch) {
   save(loadBookings().map((b) => (b.token === token ? { ...b, ...patch } : b)))
 }

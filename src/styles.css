@@ -156,6 +156,9 @@ footer .brand strong { color: #fff; }
 footer .brand small { color: var(--gold-soft); }
 footer address, footer .reg { font: 13px Arial, sans-serif; color: #b9c7bf; font-style: normal; margin: 6px 0 0; }
 footer .reg { color: var(--gold-soft); }
+.foot-links { width: 100%; display: flex; flex-wrap: wrap; gap: 8px 18px; font: 13px Arial, sans-serif; }
+.foot-links a { color: #9fd6c9; text-decoration: none; }
+.foot-links a:hover { text-decoration: underline; }
 footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%; padding: 4px; width: 52px; height: 52px; }
 
 /* booking modal */
