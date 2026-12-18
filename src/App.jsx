@@ -303,6 +303,7 @@ export default function App() {
           </div>
           <p>Traditional Unani consultation in Pernambut, Tamil Nadu.</p>
           <address>{CLINIC.addressLine}</address>
+          <p className="reg">Registered clinic (TN Clinical Establishments Act): VELRAYU20250015019, valid till 18 March 2030</p>
         </div>
       </footer>
 
