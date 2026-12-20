@@ -256,3 +256,7 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
 
 /* Phone: keep the concerns panel clear of the sticky header after a body tap */
 .panel { scroll-margin-top: 96px; }
+
+.nerves-figure { margin: 14px 0 0; text-align: center; }
+.nerves-figure img { width: 100%; max-width: 240px; height: auto; border-radius: 12px; }
+.nerves-figure figcaption { font: 13px Arial, sans-serif; color: #5b6d64; margin-top: 6px; }
