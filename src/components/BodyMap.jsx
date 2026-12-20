@@ -54,10 +54,6 @@ export default function BodyMap({ selected, onSelect, onHoverChange }) {
         }}
         onStructureHover={(key) => onHoverChange?.(key ? KEY_TO_REGION[key] ?? null : null)}
       />
-      <figure className="nerves-figure">
-        <img src="./nerves-diagram.svg" alt="Diagram of the nervous system: brain, spinal cord and nerves to the arms and legs" loading="lazy" />
-        <figcaption>Nervous system (simple diagram). Tingling, numbness, burning or pain along a nerve path: book a consultation.</figcaption>
-      </figure>
       <p className="model-credit">
         3D model: BodyParts3D © DBCLS (CC BY 4.0); female organs: HuBMAP (CC BY 4.0); female body: MakeHuman (CC0). Modified by open-anatomy-3d (CC BY 4.0).
       </p>
