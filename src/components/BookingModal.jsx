@@ -86,6 +86,7 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
     sendToSheet(record, CLINIC.sheetUrl)
     // WhatsApp formatting: *bold*, emoji labels and a clear token line for the doctor.
     const lines = [
+      '*WEBSITE BOOKING REQUEST*',
       `*TOKEN: ${record.token}*`,
       '━━━━━━━━━━━━━━━',
       `*Name:* ${record.name}`,
