@@ -86,17 +86,17 @@ export default function BookingModal({ open, onClose, concerns, regionLabel }) {
     sendToSheet(record, CLINIC.sheetUrl)
     // WhatsApp formatting: *bold*, emoji labels and a clear token line for the doctor.
     const lines = [
-      `*TOKEN: ${record.token}*`,
+      `🎫 *TOKEN: ${record.token}*`,
       '━━━━━━━━━━━━━━━',
-      `*Name:* ${record.name}`,
-      `*Phone:* ${record.phone}`,
-      record.age || record.gender ? `*Age / Gender:* ${[record.age, record.gender].filter(Boolean).join(' / ')}` : '',
-      record.area && `*Area:* ${record.area}`,
-      `*Concerns:* ${record.concerns.join(', ')}`,
-      `*Slot:* ${record.date}, ${record.slot}`,
-      record.notes && `*Notes:* ${record.notes}`,
+      `👤 *Name:* ${record.name}`,
+      `📱 *Phone:* ${record.phone}`,
+      record.age || record.gender ? `🎂 *Age / Gender:* ${[record.age, record.gender].filter(Boolean).join(' / ')}` : '',
+      record.area && `📍 *Area:* ${record.area}`,
+      `🩺 *Concerns:* ${record.concerns.join(', ')}`,
+      `🗓️ *Slot:* ${record.date}, ${record.slot}`,
+      record.notes && `📝 *Notes:* ${record.notes}`,
       '━━━━━━━━━━━━━━━',
-      'Please confirm the slot. Thank you.',
+      'Please confirm the slot. 🙏',
     ].filter(Boolean)
     const message = lines.join('\n')
     const url = `https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent(message)}`
