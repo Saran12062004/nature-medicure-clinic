@@ -15,6 +15,7 @@ const REGION_KEYS = {
   legs: ['femur_l', 'femur_r', 'quadriceps_l', 'quadriceps_r', 'hamstrings_l', 'hamstrings_r', 'calf_l', 'calf_r', 'veins_leg_l', 'veins_leg_r'],
   feet: ['foot_l', 'foot_r', 'ankle_l', 'ankle_r'],
   skin: ['forearm_l', 'forearm_r', 'upper_arm_muscles_l', 'upper_arm_muscles_r', 'humerus_l', 'humerus_r', 'hand_l', 'hand_r'],
+  nerves: ['nerves_extra'],
 }
 
 // Reverse lookup: structure key -> region id (first region wins).

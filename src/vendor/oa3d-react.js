@@ -159,7 +159,8 @@ function AnatomyModel({
         const curve = new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(p[0], p[1], p[2])));
         const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 80, r, 6, false), nerveMat);
         mesh.name = "nerve_extra";
-        mesh.raycast = () => {};
+        mesh.userData.system = "nerves";
+        mesh.userData.anatomyKey = "nerves_extra";
         nervesGroup.add(mesh);
       };
       // mirror a path for the left (+x) and right (-x) side
@@ -270,6 +271,7 @@ function AnatomyModel({
     for (const hit of e.intersections) {
       const system = hit.object.userData.system;
       if (!system || system === "skin" || !hit.object.visible) continue;
+      if (layers[system] === false) continue;
       if (!best) {
         best = hit;
         continue;
@@ -580,7 +582,7 @@ function AnatomyViewer({
     overlayRef.current?.update(anchors, w, h);
   }, []);
   const handleSelect = useCallback2((key) => {
-    const info = ANATOMY_BY_KEY2[key];
+    const info = ANATOMY_BY_KEY2[key] ?? (key === "nerves_extra" ? { key, system: "nerves" } : null);
     if (info) onStructureClick?.(key, info);
   }, [onStructureClick]);
   const dolly = useCallback2((factor) => {
