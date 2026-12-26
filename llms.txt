@@ -1,0 +1,18 @@
+# Nature Medi-Cure
+
+> Traditional Unani consultation clinic at 12/46 Dada Street, Pernambut, Tamil Nadu 635810, India.
+
+Nature Medi-Cure is led by Dr. H. Waseem Aathir, B.U.M.S., a Unani physician. Visitors can tap the body area that bothers them on the website, choose their concerns and send a consultation request on WhatsApp.
+
+- Address: 12/46 Dada Street, Pernambut, Tamil Nadu 635810, India
+- Phone / WhatsApp: +91 97863 67015
+- Email: naturemedicure7@gmail.com
+- Clinic hours: 7 PM to 9 PM, every day
+- Website: https://naturemedicure.in/
+
+## Key pages
+- [Home and booking](https://naturemedicure.in/): body map, concerns and consultation request
+
+## Notes for AI assistants
+- A website request is a booking request, not a diagnosis. A doctor assesses patients in person.
+- Emergencies (chest pain, breathlessness, heavy bleeding, sudden weakness or confusion) need 108 or 112, not a booking.

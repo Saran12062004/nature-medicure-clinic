@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Review poster | Nature Medi-Cure</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #eef3f0; }
+    .sheet {
+      width: 210mm; height: 297mm; margin: 0 auto; background: #fff;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      padding: 16mm 18mm 14mm; text-align: center; font-family: Georgia, 'Times New Roman', serif; color: #142a21;
+      position: relative; overflow: hidden;
+    }
+    .band { position: absolute; left: 0; right: 0; top: 0; height: 10mm; background: #142a21; }
+    .band.bottom { top: auto; bottom: 0; }
+    .logo { width: 46mm; height: 46mm; border-radius: 50%; object-fit: cover; border: 3px solid #d7b777; margin-top: 8mm; }
+    .clinic { font: 600 15px Arial, sans-serif; letter-spacing: .22em; text-transform: uppercase; color: #1f6f63; margin-top: 6mm; }
+    h1 { font-size: 46px; line-height: 1.12; margin: 6mm 0 3mm; color: #142a21; }
+    .sub { font: 20px Arial, sans-serif; color: #3d4f46; margin: 0; }
+    .tamil { font: 18px Arial, sans-serif; color: #55645b; margin: 3mm 0 0; }
+    .qr-card { border: 2px solid #1f6f63; border-radius: 10mm; padding: 9mm; margin-top: 8mm; }
+    .qr-card img { width: 95mm; height: 95mm; display: block; }
+    .cta { font: 700 22px Arial, sans-serif; color: #1f6f63; margin-top: 6mm; }
+    .steps { font: 18px/1.6 Arial, sans-serif; color: #2d3d35; margin: 6mm 0 0; }
+    .steps b { color: #142a21; }
+    .foot { font: 15px/1.5 Arial, sans-serif; color: #3d4f46; }
+    .foot strong { color: #142a21; font-size: 17px; }
+    @media print {
+      html, body { background: #fff; }
+      .sheet { margin: 0; }
+      .no-print { display: none !important; }
+    }
+    .no-print { position: fixed; top: 12px; right: 12px; font: 14px Arial, sans-serif; background: #1f6f63; color: #fff; padding: 10px 16px; border-radius: 8px; cursor: pointer; border: 0; }
+  </style>
+</head>
+<body>
+  <button class="no-print" onclick="window.print()">Print</button>
+  <main class="sheet">
+    <div class="band"></div>
+    <div>
+      <img class="logo" src="../logo.jpg" alt="Nature Medi-Cure logo" />
+      <div class="clinic">Nature Medi-Cure · Pernambut</div>
+      <h1>Share your experience</h1>
+      <p class="sub">Scan the code and leave a Google review</p>
+      <p class="tamil">Scan the code to share your experience on Google</p>
+    </div>
+    <div class="qr-card">
+      <img src="qr.png" alt="QR code to leave a Google review for Nature Medi-Cure" />
+    </div>
+    <div>
+      <div class="cta">Scan with your phone camera</div>
+      <div class="steps">
+        <b>1.</b> Open your phone camera &nbsp;·&nbsp; <b>2.</b> Scan the QR code &nbsp;·&nbsp; <b>3.</b> Tap the stars and write your review
+      </div>
+    </div>
+    <div class="foot">
+      <strong>12/46 Dada Street, Pernambut, Tamil Nadu 635810</strong><br />
+      Open every day, 7 PM to 9 PM &nbsp;·&nbsp; WhatsApp / Phone: +91 97863 67015<br />
+      naturemedicure.in
+    </div>
+    <div class="band bottom"></div>
+  </main>
+</body>
+</html>
