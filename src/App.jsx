@@ -311,6 +311,7 @@ export default function App() {
             <a href="/conditions/skin-conditions/">Skin problems</a>
             <a href="/conditions/nerve-pain-numbness/">Nerve pain &amp; numbness</a>
             <a href="/conditions/headache-migraine/">Headache &amp; migraine</a>
+            <a href="/review/">Leave a Google review</a>
           </nav>
           <p className="reg">Registered clinic (TN Clinical Establishments Act): VELRAYU20250015019, valid till 18 March 2030</p>
         </div>
