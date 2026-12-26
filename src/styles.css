@@ -257,3 +257,9 @@ footer .brand img { background: #fff; mix-blend-mode: normal; border-radius: 50%
 /* Phone: keep the concerns panel clear of the sticky header after a body tap */
 .panel { scroll-margin-top: 96px; }
 
+
+.howto-steps { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 14px; counter-reset: step; }
+.howto-steps li { counter-increment: step; position: relative; padding: 14px 16px 14px 58px; background: #fff; border: 1px solid #dfe8e3; border-radius: 12px; font: 16px/1.5 Arial, sans-serif; color: #2d3d35; }
+.howto-steps li::before { content: counter(step); position: absolute; left: 16px; top: 13px; width: 28px; height: 28px; border-radius: 50%; background: #1f6f63; color: #fff; display: grid; place-items: center; font: 600 14px Arial, sans-serif; }
+.howto-note { margin-top: 18px; font: 15px Arial, sans-serif; color: #55645b; }
+.foot-links-title { font: 12px Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-soft); margin: 22px 0 10px; }

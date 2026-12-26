@@ -228,6 +228,20 @@ export default function App() {
           </div>
         </section>
 
+        <section id="how-to-book">
+          <div className="wrap">
+            <div className="eyebrow">New here?</div>
+            <h2>How to book a consultation</h2>
+            <ol className="howto-steps">
+              <li><strong>Find your concern.</strong> Tap an area on the 3D body, or choose one from the list below it (eg. Nerves &amp; Sensation).</li>
+              <li><strong>Pick what bothers you.</strong> Tick the concerns that match, then press Book consultation.</li>
+              <li><strong>Choose a day and time.</strong> Clinic is open every day, 7 PM to 9 PM.</li>
+              <li><strong>Send the request on WhatsApp.</strong> You get a token number. The clinic confirms your slot on WhatsApp.</li>
+            </ol>
+            <p className="howto-note">Prefer to talk first? WhatsApp us on {CLINIC.phoneDisplay}. For emergencies, call 108 or 112.</p>
+          </div>
+        </section>
+
         <section className="soft" id="faq">
           <div className="wrap faq-wrap">
             <div>
@@ -303,6 +317,7 @@ export default function App() {
           </div>
           <p>Traditional Unani consultation in Pernambut, Tamil Nadu.</p>
           <address>{CLINIC.addressLine}</address>
+          <div className="foot-links-title">Health concerns and guides</div>
           <nav className="foot-links" aria-label="Health concerns">
             <a href="/pernambut/">Unani clinic in Pernambut</a>
             <a href="/conditions/joint-pain/">Joint pain</a>
