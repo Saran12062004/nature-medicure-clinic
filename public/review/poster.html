@@ -29,6 +29,11 @@
     .steps b { color: #142a21; }
     .foot { font: 15px/1.5 Arial, sans-serif; color: #3d4f46; }
     .foot strong { color: #142a21; font-size: 17px; }
+    .book { display: flex; align-items: center; gap: 6mm; justify-content: center; margin-top: 5mm; padding: 4mm 6mm; border: 1.5px solid #d7b777; border-radius: 6mm; background: #fbf7ee; }
+    .book img { width: 30mm; height: 30mm; display: block; }
+    .book-title { font: 700 19px Arial, sans-serif; color: #142a21; text-align: left; }
+    .book-text { font: 15px Arial, sans-serif; color: #3d4f46; text-align: left; margin-top: 2mm; }
+    .book-text b { color: #1f6f63; }
     @media print {
       html, body { background: #fff; }
       .sheet { margin: 0; }
@@ -50,6 +55,13 @@
     </div>
     <div class="qr-card">
       <img src="qr.png" alt="QR code to leave a Google review for Nature Medi-Cure" />
+    </div>
+    <div class="book">
+      <img src="booking-qr.png" alt="QR code to book a consultation on naturemedicure.in" />
+      <div>
+        <div class="book-title">Book a consultation</div>
+        <div class="book-text">Scan the second code or visit <b>naturemedicure.in</b></div>
+      </div>
     </div>
     <div>
       <div class="cta">Scan with your phone camera</div>
