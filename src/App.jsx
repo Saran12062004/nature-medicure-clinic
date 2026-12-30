@@ -172,7 +172,7 @@ export default function App() {
               <p>Every consultation follows the same principles: careful listening, clear explanation and a treatment plan made for each person.</p>
             </div>
             <div className="generations">
-              <div className="tile"><span className="tag">Grandfather</span><h3>Hakeem Mubarak Ali (1952–2023)</h3><p>Practised Unani medicine in Pernambut and nearby villages from 1952 to 2023, known for careful patient care and affordable treatment.</p></div>
+              <div className="tile"><span className="tag">Grandfather</span><h3>Hakeem Mubarak Ali (1952–2023)</h3><p>Practised Unani medicine in Pernambut and nearby villages from 1952 to 2023. He prepared his medicines personally and was known for patient care, with the aim of giving patients relief at a fair cost.</p><p>His knowledge continues through his son, Dr. Hakeem Noorul Ameen, and his grandson, Dr. Waseem Aathir, who carry forward the traditional formulations and the commitment to patient welfare.</p></div>
               <div className="tile"><span className="tag">Father</span><h3>Dr. Hakeem Noorul Ameen</h3><p>Preserved and carried forward the knowledge passed down in the family.</p></div>
             </div>
           </div>
