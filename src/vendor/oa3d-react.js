@@ -155,7 +155,7 @@ function AnatomyModel({
     const nervesGroup = systemGroups2.get("nerves");
     if (nervesGroup) {
       const nerveMat = new THREE.MeshStandardMaterial({ color: "#f2c14e", emissive: "#f2c14e", emissiveIntensity: 0.9, roughness: 0.5, metalness: 0 });
-      const addNerve = (pts, r = 0.0055) => {
+      const addNerve = (pts, r = 0.0105) => {
         const curve = new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(p[0], p[1], p[2])));
         const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 80, r, 6, false), nerveMat);
         mesh.name = "nerve_extra";
@@ -166,16 +166,22 @@ function AnatomyModel({
       // mirror a path for the left (+x) and right (-x) side
       const both = (pts, r) => { addNerve(pts, r); addNerve(pts.map((p) => [-p[0], p[1], p[2]]), r); };
       // spinal nerve trunks to arms
-      both([[0.0, 1.42, -0.05], [0.07, 1.41, -0.04], [0.13, 1.35, -0.03], [0.19, 1.22, -0.03], [0.23, 1.04, -0.01], [0.26, 0.9, 0.0], [0.28, 0.8, 0.03]]);
+      both([[0.0, 1.42, -0.05], [0.07, 1.41, -0.04], [0.13, 1.35, -0.03], [0.19, 1.22, -0.03], [0.23, 1.04, -0.01], [0.26, 0.9, 0.0], [0.28, 0.8, 0.03]], 0.012);
+      // hand branches
+      both([[0.28, 0.8, 0.03], [0.3, 0.72, 0.02], [0.32, 0.64, 0.01], [0.33, 0.58, 0.0]], 0.007);
       // median/ulnar-like forearm branches
-      both([[0.19, 1.24, -0.02], [0.22, 1.1, 0.0], [0.25, 0.98, 0.01], [0.27, 0.86, 0.02]], 0.0035);
+      both([[0.19, 1.24, -0.02], [0.22, 1.1, 0.0], [0.25, 0.98, 0.01], [0.27, 0.86, 0.02]], 0.008);
       // sciatic-like trunk down the leg (back of thigh)
-      both([[0.0, 0.94, -0.05], [0.07, 0.9, -0.05], [0.1, 0.78, -0.07], [0.1, 0.64, -0.07], [0.09, 0.48, -0.06], [0.09, 0.3, -0.06], [0.1, 0.12, -0.03], [0.1, 0.06, 0.0]]);
+      both([[0.0, 0.94, -0.05], [0.07, 0.9, -0.05], [0.1, 0.78, -0.07], [0.1, 0.64, -0.07], [0.09, 0.48, -0.06], [0.09, 0.3, -0.06], [0.1, 0.12, -0.03], [0.1, 0.06, 0.0]], 0.012);
+      // foot branches
+      both([[0.1, 0.06, 0.0], [0.1, 0.03, 0.05], [0.1, 0.01, 0.1]], 0.007);
+      // peroneal branch down the outer leg
+      both([[0.09, 0.48, -0.06], [0.11, 0.4, 0.0], [0.11, 0.25, 0.01], [0.11, 0.1, 0.02]], 0.007);
       // front thigh branch
-      both([[0.07, 0.92, -0.02], [0.08, 0.75, 0.02], [0.08, 0.6, 0.03], [0.08, 0.46, 0.03]], 0.0035);
+      both([[0.07, 0.92, -0.02], [0.08, 0.75, 0.02], [0.08, 0.6, 0.03], [0.08, 0.46, 0.03]], 0.007);
       // intercostal nerves: from spine around the ribs to the front
       for (const y of [1.3, 1.23, 1.16, 1.09, 1.02]) {
-        both([[0.0, y, -0.05], [0.08, y - 0.01, -0.02], [0.13, y - 0.02, 0.03], [0.1, y - 0.03, 0.06]], 0.0030);
+        both([[0.0, y, -0.05], [0.08, y - 0.01, -0.02], [0.13, y - 0.02, 0.03], [0.1, y - 0.03, 0.06]], 0.005);
       }
       // nerves to the head region already come from cranial_nerves
     }
